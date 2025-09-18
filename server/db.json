@@ -1,0 +1,40 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Nem chua",
+      "content": "haha",
+      "img": "https://static.vinwonders.com/production/gia-nem-chua-o-thanh-hoa.jpg",
+      "date": "18/9/2025",
+      "status": "Chưa xuất bản",
+      "isStatus": false
+    },
+    {
+      "id": 2,
+      "title": "Chả tôm",
+      "content": "haha",
+      "img": "https://static.vinwonders.com/production/gia-nem-chua-o-thanh-hoa.jpg",
+      "date": "17/9/2025",
+      "status": "Đã xuất bản",
+      "isStatus": true
+    },
+    {
+      "id": 3,
+      "title": "Bánh gai tứ trụ",
+      "content": "haha",
+      "img": "https://static.vinwonders.com/production/gia-nem-chua-o-thanh-hoa.jpg",
+      "date": "19/9/2025",
+      "status": "Đã xuất bản",
+      "isStatus": true
+    },
+    {
+      "title": "sssdđ",
+      "content": "sss",
+      "img": "sssssss",
+      "date": "18/9/2025",
+      "status": "Đã xuất bản",
+      "isStatus": true,
+      "id": 4
+    }
+  ]
+}
